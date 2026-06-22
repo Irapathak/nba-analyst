@@ -1,0 +1,24 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      NBA_ANALYST_BACKEND: stub
+      NBA_ANALYST_API_KEYS: ${NBA_ANALYST_API_KEYS:-dev-key-change-me}
+      NBA_ANALYST_RATE_LIMIT: ${NBA_ANALYST_RATE_LIMIT:-30/minute}
+      NBA_ANALYST_DB_PATH: /app/data/nba.sqlite
+    volumes:
+      - api-data:/app/data
+    restart: unless-stopped
+
+  # Optional: Prometheus to scrape /metrics (uncomment + add prometheus.yml).
+  # prometheus:
+  #   image: prom/prometheus:latest
+  #   ports:
+  #     - "9090:9090"
+  #   volumes:
+  #     - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+
+volumes:
+  api-data:

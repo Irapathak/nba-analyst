@@ -1,0 +1,86 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nba-analyst-llm"
+version = "0.1.0"
+description = "Fine-tuned, evaluated, and deployed NBA analyst LLM (data pipeline -> QLoRA -> evals -> FastAPI -> demo)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "nba-analyst-llm" }]
+
+# Core deps needed for the data pipeline + serving API + evals (CPU-friendly).
+# Heavy training deps (torch/transformers/peft/bitsandbytes) live in the
+# optional [train] extra so the API/data layers stay lightweight to install.
+dependencies = [
+    "pandas>=2.1",
+    "numpy>=1.26",
+    "requests>=2.31",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+    "nba_api>=1.4.1",
+    "tenacity>=8.2",
+    "pydantic>=2.6",
+    "pydantic-settings>=2.2",
+    "python-dotenv>=1.0",
+    "tqdm>=4.66",
+    "rich>=13.7",
+    "typer>=0.12",
+]
+
+[project.optional-dependencies]
+serve = [
+    "fastapi>=0.111",
+    "uvicorn[standard]>=0.29",
+    "slowapi>=0.1.9",
+    "prometheus-client>=0.20",
+    "httpx>=0.27",
+    "openai>=1.30",
+]
+eval = [
+    "rouge-score>=0.1.2",
+    "scikit-learn>=1.4",
+    "openai>=1.30",
+    "matplotlib>=3.8",
+]
+train = [
+    "torch>=2.3",
+    "transformers>=4.43",
+    "peft>=0.11",
+    "trl>=0.9",
+    "datasets>=2.19",
+    "accelerate>=0.31",
+    "bitsandbytes>=0.43",
+    "wandb>=0.17",
+    "sentencepiece>=0.2",
+]
+dev = [
+    "pytest>=8.1",
+    "ruff>=0.4",
+    "black>=24.4",
+]
+
+[project.scripts]
+nba-analyst = "nba_analyst.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.black]
+line-length = 100
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

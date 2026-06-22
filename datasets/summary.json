@@ -1,0 +1,12 @@
+{
+  "total": 434,
+  "train": 391,
+  "val": 43,
+  "by_task": {
+    "predictive_commentary": 200,
+    "game_analysis": 200,
+    "player_comparison": 34
+  },
+  "used_teacher": false,
+  "out_dir": "/Users/irapathak/Desktop/sportsAnalysis/datasets"
+}

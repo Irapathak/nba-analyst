@@ -1,0 +1,34 @@
+# QLoRA fine-tuning config for Llama 3.1 8B on the NBA analysis dataset.
+# Override any field here; unknown fields are ignored.
+# Usage: nba-analyst train --config configs/train.yaml
+
+base_model: meta-llama/Meta-Llama-3.1-8B-Instruct
+train_file: datasets/train.jsonl
+val_file: datasets/val.jsonl
+output_dir: outputs/llama3-nba-qlora
+max_seq_len: 1024
+
+load_in_4bit: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+
+epochs: 3.0
+per_device_batch_size: 2
+grad_accum: 8
+learning_rate: 0.0002
+warmup_ratio: 0.03
+lr_scheduler: cosine
+max_grad_norm: 0.3
+optim: paged_adamw_8bit
+bf16: true
+
+logging_steps: 5
+eval_strategy: steps
+eval_steps: 20
+save_steps: 50
+save_total_limit: 2
+seed: 42
+
+wandb_project: nba-analyst-llm
+report_to: wandb   # set to "none" to disable W&B

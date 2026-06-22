@@ -1,0 +1,2 @@
+[console_scripts]
+nba-analyst = nba_analyst.cli:app

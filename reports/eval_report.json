@@ -1,0 +1,1089 @@
+{
+  "summary": {
+    "n": 40,
+    "factual_accuracy": {
+      "base": 0.4166,
+      "tuned": 1.0,
+      "delta": 0.5834
+    },
+    "number_grounding": {
+      "base": 0.125,
+      "tuned": 1.0,
+      "delta": 0.875
+    },
+    "hallucination_rate": {
+      "base": 0.6125,
+      "tuned": 0.0,
+      "delta": -0.6125
+    },
+    "rouge_l": {
+      "base": 0.1179,
+      "tuned": 0.2122,
+      "delta": 0.0943
+    },
+    "winner_correct": {
+      "base": 1.0,
+      "tuned": 1.0,
+      "delta": 0.0
+    },
+    "score_correct": {
+      "base": 0.0,
+      "tuned": 1.0,
+      "delta": 1.0
+    },
+    "top_scorer_mentioned": {
+      "base": 0.0,
+      "tuned": 1.0,
+      "delta": 1.0
+    }
+  },
+  "config": {
+    "n": 40,
+    "backend": "stub",
+    "base_model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "adapter_path": "",
+    "judge_model": null
+  },
+  "examples": [
+    {
+      "id": "0022300040:predictive_commentary",
+      "task": "predictive_commentary",
+      "base": {
+        "text": "It was a competitive NBA matchup. MIL came out on top in a hard-fought game. Their star had a big night with around 43 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.0926,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "MIL defeated DEN 136-110, a 26-point result. Anthony Cunningham led the way with 40 points, 2 rebounds, and 6 assists. Domantas Williams chipped in 27 points to support the effort. The margin reflects MIL's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.1468,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300004:predictive_commentary",
+      "task": "predictive_commentary",
+      "base": {
+        "text": "It was a competitive NBA matchup. NYK came out on top in a hard-fought game. Their star had a big night with around 25 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.0926,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "NYK defeated DEN 109-81, a 28-point result. Domantas Adebayo led the way with 22 points, 2 rebounds, and 6 assists. Jimmy Booker chipped in 17 points to support the effort. The margin reflects NYK's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.1468,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300033:game_analysis",
+      "task": "game_analysis",
+      "base": {
+        "text": "It was a competitive NBA matchup. DEN came out on top in a hard-fought game. Their star had a big night with around 34 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.1308,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "DEN defeated OKC 120-106, a 14-point result. Paolo Adebayo led the way with 31 points, 2 rebounds, and 6 assists. Damian Sabonis chipped in 26 points to support the effort. The margin reflects DEN's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.3148,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300064:game_analysis",
+      "task": "game_analysis",
+      "base": {
+        "text": "It was a competitive NBA matchup. NYK came out on top in a hard-fought game. Their star had a big night with around 30 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.1333,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "NYK defeated PHI 108-88, a 20-point result. Jimmy Booker led the way with 27 points, 1 rebounds, and 8 assists. Jimmy Williams chipped in 20 points to support the effort. The margin reflects NYK's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.3019,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "compare:Anthony Cunningham|Jimmy Williams",
+      "task": "player_comparison",
+      "base": {
+        "text": "Both players have been productive. Based on the per-game averages provided, the more efficient, higher-volume scorer holds a slight edge, though both contribute meaningfully across the box score.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.129,
+        "winner_correct": NaN,
+        "score_correct": NaN,
+        "top_scorer_mentioned": NaN,
+        "checks": 0
+      },
+      "tuned": {
+        "text": "Both players have been productive. Based on the per-game averages provided, the more efficient, higher-volume scorer holds a slight edge, though both contribute meaningfully across the box score.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.129,
+        "winner_correct": NaN,
+        "score_correct": NaN,
+        "top_scorer_mentioned": NaN,
+        "checks": 0
+      }
+    },
+    {
+      "id": "0022300004:game_analysis",
+      "task": "game_analysis",
+      "base": {
+        "text": "It was a competitive NBA matchup. NYK came out on top in a hard-fought game. Their star had a big night with around 25 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.1333,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "NYK defeated DEN 109-81, a 28-point result. Domantas Adebayo led the way with 22 points, 2 rebounds, and 6 assists. Jimmy Booker chipped in 17 points to support the effort. The margin reflects NYK's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.3208,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "compare:Kawhi Tatum|Kawhi Banchero",
+      "task": "player_comparison",
+      "base": {
+        "text": "Both players have been productive. Based on the per-game averages provided, the more efficient, higher-volume scorer holds a slight edge, though both contribute meaningfully across the box score.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.129,
+        "winner_correct": NaN,
+        "score_correct": NaN,
+        "top_scorer_mentioned": NaN,
+        "checks": 0
+      },
+      "tuned": {
+        "text": "Both players have been productive. Based on the per-game averages provided, the more efficient, higher-volume scorer holds a slight edge, though both contribute meaningfully across the box score.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.129,
+        "winner_correct": NaN,
+        "score_correct": NaN,
+        "top_scorer_mentioned": NaN,
+        "checks": 0
+      }
+    },
+    {
+      "id": "0022300173:game_analysis",
+      "task": "game_analysis",
+      "base": {
+        "text": "It was a competitive NBA matchup. MIL came out on top in a hard-fought game. Their star had a big night with around 32 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.1132,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "MIL defeated BOS 126-101, a 25-point result. Domantas Williams led the way with 29 points, 4 rebounds, and 6 assists. Anthony Cunningham chipped in 28 points to support the effort. The margin reflects MIL's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.3178,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300122:predictive_commentary",
+      "task": "predictive_commentary",
+      "base": {
+        "text": "It was a competitive NBA matchup. BOS came out on top in a hard-fought game. Their star had a big night with around 29 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.1101,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "BOS defeated NYK 104-102, a 2-point result. Domantas Butler led the way with 26 points, 1 rebounds, and 6 assists. Domantas Adebayo chipped in 21 points to support the effort. The margin reflects BOS's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.1455,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300185:predictive_commentary",
+      "task": "predictive_commentary",
+      "base": {
+        "text": "It was a competitive NBA matchup. GSW came out on top in a hard-fought game. Their star had a big night with around 29 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.0926,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "GSW defeated LAL 116-95, a 21-point result. Jalen Young led the way with 26 points, 3 rebounds, and 7 assists. Jimmy Booker chipped in 23 points to support the effort. The margin reflects GSW's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.1468,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300150:game_analysis",
+      "task": "game_analysis",
+      "base": {
+        "text": "It was a competitive NBA matchup. OKC came out on top in a hard-fought game. Their star had a big night with around 31 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.1284,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "OKC defeated DEN 113-99, a 14-point result. Damian Sabonis led the way with 28 points, 9 rebounds, and 2 assists. Paolo Adebayo chipped in 24 points to support the effort. The margin reflects OKC's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.2909,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300054:game_analysis",
+      "task": "game_analysis",
+      "base": {
+        "text": "It was a competitive NBA matchup. PHI came out on top in a hard-fought game. Their star had a big night with around 28 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.16,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "PHI defeated BOS 122-103, a 19-point result. Jimmy Williams led the way with 25 points, 0 rebounds, and 5 assists. Domantas Butler chipped in 24 points to support the effort. The margin reflects PHI's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.3168,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "compare:Jimmy Booker|Marcus Booker",
+      "task": "player_comparison",
+      "base": {
+        "text": "Both players have been productive. Based on the per-game averages provided, the more efficient, higher-volume scorer holds a slight edge, though both contribute meaningfully across the box score.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.129,
+        "winner_correct": NaN,
+        "score_correct": NaN,
+        "top_scorer_mentioned": NaN,
+        "checks": 0
+      },
+      "tuned": {
+        "text": "Both players have been productive. Based on the per-game averages provided, the more efficient, higher-volume scorer holds a slight edge, though both contribute meaningfully across the box score.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.129,
+        "winner_correct": NaN,
+        "score_correct": NaN,
+        "top_scorer_mentioned": NaN,
+        "checks": 0
+      }
+    },
+    {
+      "id": "0022300158:game_analysis",
+      "task": "game_analysis",
+      "base": {
+        "text": "It was a competitive NBA matchup. DEN came out on top in a hard-fought game. Their star had a big night with around 30 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.1132,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "DEN defeated PHI 125-109, a 16-point result. Jimmy Williams led the way with 27 points, 4 rebounds, and 3 assists. Devin Johnson chipped in 22 points to support the effort. The margin reflects DEN's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.2804,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300092:game_analysis",
+      "task": "game_analysis",
+      "base": {
+        "text": "It was a competitive NBA matchup. PHI came out on top in a hard-fought game. Their star had a big night with around 41 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.1538,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "PHI defeated LAL 116-115, a 1-point result. Devin Johnson led the way with 38 points, 0 rebounds, and 4 assists. Trae Williams chipped in 29 points to support the effort. The margin reflects PHI's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.3048,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300093:predictive_commentary",
+      "task": "predictive_commentary",
+      "base": {
+        "text": "It was a competitive NBA matchup. BOS came out on top in a hard-fought game. Their star had a big night with around 29 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.0926,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "BOS defeated PHI 128-116, a 12-point result. Domantas Butler led the way with 26 points, 11 rebounds, and 3 assists. Paolo Banchero chipped in 25 points to support the effort. The margin reflects BOS's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.1468,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300030:game_analysis",
+      "task": "game_analysis",
+      "base": {
+        "text": "It was a competitive NBA matchup. PHI came out on top in a hard-fought game. Their star had a big night with around 31 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.1455,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "PHI defeated OKC 100-95, a 5-point result. Jimmy Williams led the way with 28 points, 10 rebounds, and 8 assists. Anthony Sabonis chipped in 26 points to support the effort. The margin reflects PHI's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.3243,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300119:predictive_commentary",
+      "task": "predictive_commentary",
+      "base": {
+        "text": "It was a competitive NBA matchup. GSW came out on top in a hard-fought game. Their star had a big night with around 28 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.0926,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "GSW defeated OKC 123-101, a 22-point result. Jalen Young led the way with 25 points, 8 rebounds, and 9 assists. Jalen Edwards chipped in 22 points to support the effort. The margin reflects GSW's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.1468,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300147:predictive_commentary",
+      "task": "predictive_commentary",
+      "base": {
+        "text": "It was a competitive NBA matchup. PHI came out on top in a hard-fought game. Their star had a big night with around 33 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.0926,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "PHI defeated DEN 135-101, a 34-point result. Paolo Adebayo led the way with 30 points, 11 rebounds, and 9 assists. Devin Johnson chipped in 26 points to support the effort. The margin reflects PHI's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.1468,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300043:game_analysis",
+      "task": "game_analysis",
+      "base": {
+        "text": "It was a competitive NBA matchup. LAL came out on top in a hard-fought game. Their star had a big night with around 29 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.1584,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "LAL defeated DEN 119-115, a 4-point result. Paolo Adebayo led the way with 26 points, 0 rebounds, and 4 assists. Trae Williams chipped in 23 points to support the effort. The margin reflects LAL's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.2941,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300175:predictive_commentary",
+      "task": "predictive_commentary",
+      "base": {
+        "text": "It was a competitive NBA matchup. NYK came out on top in a hard-fought game. Their star had a big night with around 38 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.0926,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "NYK defeated MIL 129-103, a 26-point result. Domantas Adebayo led the way with 35 points, 3 rebounds, and 9 assists. Jimmy Booker chipped in 29 points to support the effort. The margin reflects NYK's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.1468,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300077:predictive_commentary",
+      "task": "predictive_commentary",
+      "base": {
+        "text": "It was a competitive NBA matchup. LAL came out on top in a hard-fought game. Their star had a big night with around 27 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.1101,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "LAL defeated BOS 109-107, a 2-point result. Jimmy Booker led the way with 24 points, 6 rebounds, and 1 assists. Domantas Butler chipped in 20 points to support the effort. The margin reflects LAL's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.1455,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300037:game_analysis",
+      "task": "game_analysis",
+      "base": {
+        "text": "It was a competitive NBA matchup. PHI came out on top in a hard-fought game. Their star had a big night with around 30 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.1284,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "PHI defeated BOS 120-107, a 13-point result. Paolo Banchero led the way with 27 points, 7 rebounds, and 2 assists. Devin Johnson chipped in 26 points to support the effort. The margin reflects PHI's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.2909,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300050:game_analysis",
+      "task": "game_analysis",
+      "base": {
+        "text": "It was a competitive NBA matchup. OKC came out on top in a hard-fought game. Their star had a big night with around 29 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.1429,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "OKC defeated LAL 111-109, a 2-point result. Damian Sabonis led the way with 26 points, 5 rebounds, and 7 assists. Jimmy Booker chipped in 25 points to support the effort. The margin reflects OKC's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.303,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300051:predictive_commentary",
+      "task": "predictive_commentary",
+      "base": {
+        "text": "It was a competitive NBA matchup. DEN came out on top in a hard-fought game. Their star had a big night with around 31 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.0926,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "DEN defeated GSW 112-99, a 13-point result. Bam Johnson led the way with 28 points, 8 rebounds, and 10 assists. Paolo Adebayo chipped in 22 points to support the effort. The margin reflects DEN's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.1468,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300105:game_analysis",
+      "task": "game_analysis",
+      "base": {
+        "text": "It was a competitive NBA matchup. NYK came out on top in a hard-fought game. Their star had a big night with around 28 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.1429,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "NYK defeated LAL 123-111, a 12-point result. Jimmy Booker led the way with 25 points, 5 rebounds, and 2 assists. Trae Williams chipped in 22 points to support the effort. The margin reflects NYK's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.3232,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "compare:Luka Williams|Kawhi Cunningham",
+      "task": "player_comparison",
+      "base": {
+        "text": "Both players have been productive. Based on the per-game averages provided, the more efficient, higher-volume scorer holds a slight edge, though both contribute meaningfully across the box score.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.129,
+        "winner_correct": NaN,
+        "score_correct": NaN,
+        "top_scorer_mentioned": NaN,
+        "checks": 0
+      },
+      "tuned": {
+        "text": "Both players have been productive. Based on the per-game averages provided, the more efficient, higher-volume scorer holds a slight edge, though both contribute meaningfully across the box score.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.129,
+        "winner_correct": NaN,
+        "score_correct": NaN,
+        "top_scorer_mentioned": NaN,
+        "checks": 0
+      }
+    },
+    {
+      "id": "0022300133:predictive_commentary",
+      "task": "predictive_commentary",
+      "base": {
+        "text": "It was a competitive NBA matchup. LAL came out on top in a hard-fought game. Their star had a big night with around 31 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.0926,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "LAL defeated OKC 132-120, a 12-point result. Damian Sabonis led the way with 28 points, 8 rebounds, and 0 assists. Anthony Sabonis chipped in 27 points to support the effort. The margin reflects LAL's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.1468,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300008:game_analysis",
+      "task": "game_analysis",
+      "base": {
+        "text": "It was a competitive NBA matchup. PHI came out on top in a hard-fought game. Their star had a big night with around 37 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.1333,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "PHI defeated LAL 106-90, a 16-point result. Devin Johnson led the way with 34 points, 6 rebounds, and 0 assists. Trae Williams chipped in 22 points to support the effort. The margin reflects PHI's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.3019,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300088:predictive_commentary",
+      "task": "predictive_commentary",
+      "base": {
+        "text": "It was a competitive NBA matchup. BOS came out on top in a hard-fought game. Their star had a big night with around 29 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.0926,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "BOS defeated OKC 121-109, a 12-point result. Domantas Butler led the way with 26 points, 7 rebounds, and 10 assists. Damian Sabonis chipped in 22 points to support the effort. The margin reflects BOS's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.1468,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300132:predictive_commentary",
+      "task": "predictive_commentary",
+      "base": {
+        "text": "It was a competitive NBA matchup. GSW came out on top in a hard-fought game. Their star had a big night with around 34 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.0926,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "GSW defeated NYK 114-102, a 12-point result. Jalen Young led the way with 31 points, 8 rebounds, and 7 assists. Jimmy Booker chipped in 24 points to support the effort. The margin reflects GSW's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.1468,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300156:game_analysis",
+      "task": "game_analysis",
+      "base": {
+        "text": "It was a competitive NBA matchup. NYK came out on top in a hard-fought game. Their star had a big night with around 29 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.14,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "NYK defeated OKC 132-121, a 11-point result. Anthony Sabonis led the way with 26 points, 0 rebounds, and 1 assists. Damian Sabonis chipped in 26 points to support the effort. The margin reflects NYK's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.297,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300046:game_analysis",
+      "task": "game_analysis",
+      "base": {
+        "text": "It was a competitive NBA matchup. DEN came out on top in a hard-fought game. Their star had a big night with around 36 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.1284,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "DEN defeated BOS 111-99, a 12-point result. Paolo Adebayo led the way with 33 points, 11 rebounds, and 9 assists. Domantas Butler chipped in 27 points to support the effort. The margin reflects DEN's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.3273,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300016:predictive_commentary",
+      "task": "predictive_commentary",
+      "base": {
+        "text": "It was a competitive NBA matchup. OKC came out on top in a hard-fought game. Their star had a big night with around 28 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.1101,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "OKC defeated DEN 108-103, a 5-point result. Paolo Adebayo led the way with 25 points, 11 rebounds, and 5 assists. Anthony Sabonis chipped in 21 points to support the effort. The margin reflects OKC's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.1455,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300050:predictive_commentary",
+      "task": "predictive_commentary",
+      "base": {
+        "text": "It was a competitive NBA matchup. OKC came out on top in a hard-fought game. Their star had a big night with around 29 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.1101,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "OKC defeated LAL 111-109, a 2-point result. Damian Sabonis led the way with 26 points, 5 rebounds, and 7 assists. Jimmy Booker chipped in 25 points to support the effort. The margin reflects OKC's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.1455,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300181:predictive_commentary",
+      "task": "predictive_commentary",
+      "base": {
+        "text": "It was a competitive NBA matchup. LAL came out on top in a hard-fought game. Their star had a big night with around 37 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.0926,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "LAL defeated NYK 127-103, a 24-point result. Jimmy Booker led the way with 34 points, 10 rebounds, and 8 assists. Jimmy Booker chipped in 29 points to support the effort. The margin reflects LAL's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.1651,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300159:predictive_commentary",
+      "task": "predictive_commentary",
+      "base": {
+        "text": "It was a competitive NBA matchup. MIL came out on top in a hard-fought game. Their star had a big night with around 29 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.1101,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "MIL defeated DEN 112-104, a 8-point result. Anthony Cunningham led the way with 26 points, 2 rebounds, and 4 assists. Domantas Williams chipped in 21 points to support the effort. The margin reflects MIL's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.1455,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "0022300067:game_analysis",
+      "task": "game_analysis",
+      "base": {
+        "text": "It was a competitive NBA matchup. PHI came out on top in a hard-fought game. Their star had a big night with around 32 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.1308,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "PHI defeated DEN 114-101, a 13-point result. Bam Johnson led the way with 29 points, 1 rebounds, and 1 assists. Jimmy Williams chipped in 22 points to support the effort. The margin reflects PHI's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.2778,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    },
+    {
+      "id": "compare:Cade Tatum|Devin Davis",
+      "task": "player_comparison",
+      "base": {
+        "text": "Both players have been productive. Based on the per-game averages provided, the more efficient, higher-volume scorer holds a slight edge, though both contribute meaningfully across the box score.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.129,
+        "winner_correct": NaN,
+        "score_correct": NaN,
+        "top_scorer_mentioned": NaN,
+        "checks": 0
+      },
+      "tuned": {
+        "text": "Both players have been productive. Based on the per-game averages provided, the more efficient, higher-volume scorer holds a slight edge, though both contribute meaningfully across the box score.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.129,
+        "winner_correct": NaN,
+        "score_correct": NaN,
+        "top_scorer_mentioned": NaN,
+        "checks": 0
+      }
+    },
+    {
+      "id": "0022300196:predictive_commentary",
+      "task": "predictive_commentary",
+      "base": {
+        "text": "It was a competitive NBA matchup. BOS came out on top in a hard-fought game. Their star had a big night with around 30 points. Both teams competed hard and it was an entertaining contest that came down to execution in the closing minutes.",
+        "factual_accuracy": 0.3333,
+        "number_grounding": 0.0,
+        "hallucination_rate": 0.7,
+        "rouge_l": 0.0926,
+        "winner_correct": 1.0,
+        "score_correct": 0.0,
+        "top_scorer_mentioned": 0.0,
+        "checks": 3
+      },
+      "tuned": {
+        "text": "BOS defeated PHI 116-103, a 13-point result. Devin Johnson led the way with 27 points, 9 rebounds, and 1 assists. Paolo Banchero chipped in 24 points to support the effort. The margin reflects BOS's control of the game, and they carry momentum forward.",
+        "factual_accuracy": 1.0,
+        "number_grounding": 1.0,
+        "hallucination_rate": 0.0,
+        "rouge_l": 0.1468,
+        "winner_correct": 1.0,
+        "score_correct": 1.0,
+        "top_scorer_mentioned": 1.0,
+        "checks": 3
+      }
+    }
+  ]
+}
